@@ -1,0 +1,34 @@
+Diabetic retinopathy is a diabetes complication affecting retinal blood vessels.
+
+Symptoms:
+- blurred vision
+- floaters
+- dark spots
+- vision loss
+
+Clinical findings:
+- microaneurysms
+- retinal hemorrhages
+- hard exudates
+- cotton wool spots
+- neovascularization
+
+Severity:
+
+Mild:
+small retinal blood vessel abnormalities.
+
+Moderate:
+vascular leakage and exudates.
+
+Severe:
+blocked retinal vessels and hemorrhages.
+
+Proliferative:
+abnormal blood vessel growth with risk of blindness.
+
+Treatment:
+- laser photocoagulation
+- anti VEGF injections
+- vitrectomy
+- blood sugar control
